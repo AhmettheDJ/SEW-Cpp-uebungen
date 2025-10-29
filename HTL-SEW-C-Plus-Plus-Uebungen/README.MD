@@ -1,0 +1,2 @@
+Ich bin ein schüler aus HTL Rennweg,ich lade hier die übungen hoch,dabei konventiere ich die übungsbeispiele aus andere sprachen zu c++.
+Damit trainiere ich auch meine fähigkeiten Programmiersprachen zu konventieren
